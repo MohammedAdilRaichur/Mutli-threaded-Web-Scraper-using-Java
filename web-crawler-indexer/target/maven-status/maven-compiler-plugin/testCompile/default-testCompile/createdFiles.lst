@@ -1,0 +1,3 @@
+com/crawler/UrlNormalizerTest.class
+com/crawler/InvertedIndexTest.class
+com/crawler/CrawlerIntegrationTest.class

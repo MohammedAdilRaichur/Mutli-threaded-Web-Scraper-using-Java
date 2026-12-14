@@ -1,0 +1,15 @@
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/Main.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/api/SearchApiServer.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/config/CrawlConfig.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/engine/CrawlerEngine.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/engine/PageFetcher.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/frontier/PolitenessManager.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/frontier/RobotsTxtManager.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/frontier/UrlFrontier.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/frontier/UrlNormalizer.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/index/InvertedIndex.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/index/SearchEngine.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/index/TextTokenizer.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/model/CrawlTask.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/model/PageDocument.java
+/Users/Adil/Desktop/Projects/Multi-threaded web scraper and search indexer/web-crawler-indexer/src/main/java/com/crawler/model/SearchResult.java
